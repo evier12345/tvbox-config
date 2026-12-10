@@ -6,7 +6,11 @@
     { "key": "FFZY", "name": "非凡资源", "type": 1, "api": "https://api.ffzyapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1 },
     { "key": "HUYA", "name": "虎牙影视", "type": 1, "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8", "searchable": 1, "quickSearch": 1, "filterable": 1 },
     { "key": "HUOHU", "name": "火狐资源", "type": 1, "api": "https://hhzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1 },
-    { "key": "BAIDU", "name": "百度资源", "type": 1, "api": "https://api.apibdzy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1 }
+    { "key": "BAIDU", "name": "百度资源", "type": 1, "api": "https://api.apibdzy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1 },
+    { "key": "LZIAPI", "name": "量子采集", "type": 1, "api": "https://cj.lziapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1 },
+    { "key": "DYTTAPI", "name": "电影天堂采集", "type": 1, "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1 },
+    { "key": "BFZY", "name": "暴风资源", "type": 1, "api": "https://bfzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1 },
+    { "key": "CJFFZY", "name": "非凡采集", "type": 1, "api": "https://cj.ffzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1 }
   ],
   "lives": [
     { "name": "直播·IPv6", "type": 0, "url": "https://live.fanmingming.com/tv/m3u/ipv6.m3u", "ua": "okhttp/3.15" },
